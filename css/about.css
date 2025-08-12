@@ -1,0 +1,111 @@
+
+.about-cards {
+    background: linear-gradient(135deg, #0d0d0d, #1a1a1a);
+    color: #fff;
+    padding: 90px 8vw;
+    overflow: hidden;
+  }
+
+  .about-header {
+    text-align: center;
+    margin-top: -50px;
+  }
+
+  .about-header h2 {
+    font-size: 3rem;
+    background: linear-gradient(90deg, #9b5bff, #7c3aed);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: bold;
+  }
+
+  .about-header p {
+    font-size: 1.15rem;
+    color: #ccc;
+    max-width: 650px;
+    margin: 0 auto;
+    line-height: 1.6;
+  }
+
+  .about-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
+    gap: 40px;
+    align-items: center;
+    margin-top: 30px;
+  }
+
+  /* Card Styles */
+  .about-card {
+    border-radius: 20px;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+  }
+
+  .about-card:hover {
+    transform: translateY(-8px) scale(1.02);
+  }
+
+  /* Image Frame */
+  .image-frame {
+    position: relative;
+    overflow: hidden;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+  }
+
+  .image-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+  }
+
+  .image-frame:hover img {
+    transform: scale(1.08);
+  }
+
+  /* Text Card */
+  .text-card {
+    padding: 35px;
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255,255,255,0.05);
+    backdrop-filter: blur(8px);
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+  }
+
+  .text-card h3 {
+    color: #9b5bff;
+    margin-bottom: 20px;
+    font-size: 2rem;
+  }
+
+  .text-card p {
+    color: #ccc;
+    line-height: 1.7;
+    margin-bottom: 15px;
+  }
+
+  .text-card .highlight {
+    color: #fff;
+    font-size: 1.1rem;
+  }
+
+  /* Button */
+  .more-btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: linear-gradient(90deg, #7c3aed, #9b5bff);
+    color: #fff;
+    border-radius: 50px;
+    font-size: 1rem;
+    text-decoration: none;
+    font-weight: 500;
+    box-shadow: 0 4px 15px rgba(124, 58, 237, 0.4);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .more-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(124, 58, 237, 0.6);
+  }

@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Print & Graphics Studio</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/footer.css">
+<link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+/>
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #0d0d0d;
+    color: white;
+    overflow-x: hidden;
+}
+
+/* Hero */
+.hero {
+    background: linear-gradient(-45deg, #1a1a1a, #2d0f46, #0d0d0d, #1c0430);
+    background-size: 400% 400%;
+    animation: gradientBG 12s ease infinite;
+    padding: 100px 20px;
+    text-align: center;
+    box-shadow: 0 0 25px rgba(162, 0, 255, 0.5);
+}
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+.hero h1 {
+    font-size: 3rem;
+    color: #bb86fc;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeUp 1s ease forwards 0.3s;
+}
+.hero p {
+    font-size: 1.2rem;
+    color: #ccc;
+    max-width: 700px;
+    margin: auto;
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeUp 1s ease forwards 0.6s;
+}
+@keyframes fadeUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* About */
+.about {
+    padding: 60px 10%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    align-items: center;
+}
+.about img {
+    flex: 1;
+    max-width: 500px;
+    height: 550px; /* Fixed height */
+    object-fit: cover; /* Crop & maintain aspect ratio */
+    border-radius: 20px;
+    box-shadow: 0 0 30px rgba(162, 0, 255, 0.4);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.about img:hover {
+    transform: scale(1.03) rotate(-1deg);
+    box-shadow: 0 0 40px rgba(187, 134, 252, 0.7);
+}
+.about-text {
+    flex: 1;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 0 15px rgba(162, 0, 255, 0.2);
+    animation: fadeUp 1s ease forwards;
+}
+.about-text h2 {
+    color: #bb86fc;
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+.about-text p, .about-text ul {
+    color: #ccc;
+    line-height: 1.8;
+}
+.about-text ul {
+    margin-left: 20px;
+}
+.about-text li {
+    margin-bottom: 8px;
+}
+
+/* Why Choose Us */
+.why-choose {
+    padding: 60px 10%;
+    background: #111;
+}
+.why-choose h2 {
+    text-align: center;
+    color: #bb86fc;
+    margin-bottom: 40px;
+}
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+.grid-item {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(6px);
+    border: 1px solid rgba(187, 134, 252, 0.3);
+    padding: 25px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 0 15px rgba(162, 0, 255, 0.3);
+    transition: transform 0.3s, box-shadow 0.3s;
+    position: relative;
+    overflow: hidden;
+}
+.grid-item:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 25px rgba(187, 134, 252, 0.7);
+}
+.grid-item i {
+    font-size: 2.5rem;
+    color: #bb86fc;
+    margin-bottom: 10px;
+}
+.grid-item p {
+    color: #ccc;
+}
+
+/* CTA */
+.cta {
+    text-align: center;
+    padding: 50px 20px;
+    background: #1a1a1a;
+    box-shadow: 0 0 20px rgba(162, 0, 255, 0.5);
+}
+.cta h2 {
+    color: white;
+    margin-bottom: 20px;
+}
+.cta button {
+    background: transparent;
+    border: 2px solid transparent;
+    border-image: linear-gradient(45deg, #bb86fc, #a048ff);
+    border-image-slice: 1;
+    padding: 15px 35px;
+    border-radius: 30px;
+    font-size: 1rem;
+    cursor: pointer;
+    color: white;
+    transition: 0.3s;
+}
+.cta button:hover {
+    background: linear-gradient(45deg, #bb86fc, #a048ff);
+    border: none;
+    transform: scale(1.05);
+}
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    padding: 50px;
+    background-color: #0e0e0e;
+    margin-top: 80px;
+}
+
+.hero img {
+    flex: 1;
+    max-width: 500px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 0 30px rgba(162, 0, 255, 0.4);
+}
+
+.hero-text {
+    flex: 1;
+    color: #fff;
+    margin-top: -50px;
+}
+
+.hero-text h1 {
+    font-size: 2.8rem;
+    color: #bb86fc;
+    margin-bottom: 15px;
+}
+
+.hero-text p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    color: #ccc;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero img {
+        max-width: 100%;
+        height: auto;
+    }
+}
+
+</style>
+</head>
+<body>
+
+<!-- TOP INFO BAR -->
+ 
+<div class="top-info">
+  <div>
+    <a href="tel:+1234567890" title="Call Us">
+      <i class="fas fa-phone"></i>+64 220239039 +64 223424041
+    </a>
+    <a href="mailto:info@example.com" title="Email Us">
+      <i class="fas fa-envelope"></i> panmuregraphics@gmail.com
+    </a>
+  </div>
+  <div>
+    <a href="#" title="Our Address">
+      <i class="fas fa-map-marker-alt"></i>53 Queens Road, Panmure, Auckland
+    </a>
+  </div>
+  <div class="social-icons">
+    <a href="#" aria-label="Facebook" title="Facebook">
+      <i class="fab fa-facebook-f"></i>
+    </a>
+   <a href="https://wa.me/911234567890" target="_blank" aria-label="WhatsApp" title="WhatsApp">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+    <a href="#" aria-label="Instagram" title="Instagram">
+      <i class="fab fa-instagram"></i>
+    </a>
+    <a href="#" aria-label="LinkedIn" title="LinkedIn">
+      <i class="fab fa-linkedin-in"></i>
+    </a>
+  </div>
+</div>
+
+<!--  navber  -->
+
+<nav>
+  <div class="logo">
+    <img src="IMAGES/Logo (2) (1)_circle_crop.png" alt="Logo" />
+    Print & Graphics Studio
+  </div>
+
+  <button class="toggle-btn" id="menu-toggle" aria-label="Toggle Menu" aria-expanded="false">
+    <i class="fas fa-bars"></i>
+  </button>
+
+  <div class="menu" id="menu">
+    <a href="index.html"><i class="fas fa-home"></i> Home</a>
+    <a href="aboutus.html"><i class="fas fa-info-circle"></i> About Us</a>
+
+    <div class="dropdown">
+      <a href="#"><i class="fas fa-cogs"></i> Services</a>
+      <div class="dropdown-menu">
+        <a href="#">All</a>
+        <a href="#">Graphic Designing</a>
+        <a href="#">Large Printing</a>
+        <a href="#">Digital Printing</a>
+        <a href="#">Website Designing</a>
+      </div>
+    </div>
+    <a href="#"><i class="fas fa-briefcase"></i> Works</a>
+    <a href="#"><i class="fas fa-building"></i> Studio</a>
+    <a href="#"><i class="fas fa-envelope"></i> Contact</a>
+    <div class="actions">
+      <button class="quote-btn">Get Quote</button>
+    </div>
+  </div>
+</nav>
+
+
+<!-- Hero -->
+<section class="hero">
+    <div class="hero-text">
+        <h1>About Us</h1>
+        <p>Welcome to <strong>Print & Graphics Studio</strong> – where creativity meets precision, and every print tells a story. From premium printing to fast delivery, we bring your ideas to life with quality and care.</p>
+    </div>
+    <img src="IMAGES/WhatsApp Image 2025-08-11 at 10.55.51 AM (2).jpeg" alt="Print & Graphics Studio">
+</section>
+
+
+<!-- About -->
+<section class="about">
+    <img src="IMAGES/img2.jpeg" alt="">
+    <div class="about-text">
+        <h2>Our Story</h2>
+        <p>Founded in 2014 as <strong>CopyStop</strong>, we’ve evolved into <strong>Print & Graphics Studio</strong> – a modern creative hub dedicated to premium printing, fast delivery, and innovative design solutions.</p>
+        
+        <h2>What We Do</h2>
+        <ul>
+            <li>Business Cards, Flyers & Brochures</li>
+            <li>Posters, Banners & Flags</li>
+            <li>Booklets, Binding & Lamination</li>
+            <li>Signage & Vehicle Branding</li>
+            <li>Custom T-Shirt Printing & Labels</li>
+        </ul>
+
+        <h2>Our Promise</h2>
+        <p>We combine cutting-edge printing technology with personal service to bring your ideas to life – beautifully, quickly, and reliably.</p>
+    </div>
+</section>
+
+<!-- Why Choose Us -->
+<section class="why-choose">
+    <h2>Why Choose Us</h2>
+    <div class="grid">
+        <div class="grid-item"><i class="fas fa-lightbulb"></i><p>Creative & Innovative Ideas</p></div>
+        <div class="grid-item"><i class="fas fa-print"></i><p>Premium Quality Printing</p></div>
+        <div class="grid-item"><i class="fas fa-shipping-fast"></i><p>Fast & Reliable Delivery</p></div>
+        <div class="grid-item"><i class="fas fa-user-friends"></i><p>Friendly Personal Service</p></div>
+    </div>
+</section>
+
+<!-- VISIBLE-TEXT CREATIVE FOOTER -->
+<footer class="visible-footer">
+  <!-- decorative wave -->
+  <svg class="wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0,40 C200,80 400,0 720,40 C1040,80 1240,0 1440,40 L1440 0 L0 0 Z" fill="#6c3ad1"/>
+  </svg>
+
+  <div class="vf-inner">
+    <div class="vf-left">
+      <img src="IMAGES/Logo (2) (1)_circle_crop.png" alt="Print & Graphics Studio" class="vf-logo" style="height: 100px;">
+      <h2 class="vf-title">Print & Graphics Studio</h2>
+    <p class="vf-tag">
+  Creative printing & design solutions for businesses and individuals. <br>
+  Bringing your vision to life with precision and style. <br>
+  Quality. Style. Impact — every time. <br>
+  Turning ideas into reality that lasts.
+</p>
+
+
+      <div class="vf-social" aria-label="Social links">
+        <a href="#" title="Facebook"><i class="fab fa-facebook-f"></i><span class="sr-text"> Facebook</span></a>
+        <a href="#" title="WhatsApp"><i class="fab fa-whatsapp"></i><span class="sr-text"> WhatsApp</span></a>
+        <a href="#" title="Instagram"><i class="fab fa-instagram"></i><span class="sr-text"> Instagram</span></a>
+      </div>
+    </div>
+
+    <div class="vf-right">
+      <h3>Contact Us</h3>
+      <div class="vf-contact">
+        <p><strong>Phone:</strong> <a href="tel:+64220239039">+64 220239039</a>, <a href="tel:+64223424041">+64 223424041</a></p>
+        <p><strong>Email:</strong> <a href="mailto:panmuregraphics@gmail.com">panmuregraphics@gmail.com</a></p>
+        <p><strong>Address:</strong> 53 Queens Road, Panmure, Auckland</p>
+      </div>
+
+      <a class="vf-cta" href="#">Get Quote</a>
+    </div>
+  </div>
+
+  <div class="vf-bottom">© 2025 armaandeep — All Rights Reserved.</div>
+</footer>
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+
+</style>
+
+
+<!-- AOS Animation Library -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script>
+  AOS.init({ duration: 1200 });
+</script>
+<script src="script/reviwes.js"></script>
+<script src="script/count.js"></script>
+<script src="script/service.js"></script>
+<script src="script/script.js"></script>
+
+</body>
+</html>

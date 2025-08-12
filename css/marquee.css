@@ -1,0 +1,29 @@
+ .marquee-container {
+    background: linear-gradient(90deg, #111 0%, #6a0dad 100%);
+    overflow: hidden;
+    white-space: nowrap;
+    padding: 20px 0;
+    position: relative;
+  }
+
+  .marquee {
+    display: inline-block;
+    animation: scroll 15s linear infinite;
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #fff;
+  }
+
+  .marquee span {
+    margin: 0 50px;
+    color: #fff;
+  }
+
+  .marquee span.highlight {
+    color: #a855f7;
+  }
+
+  @keyframes scroll {
+    0% { transform: translateX(50%); }
+    100% { transform: translateX(-20%); }
+  }
